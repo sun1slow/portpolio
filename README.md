@@ -36,4 +36,4 @@
 
 ## 링크
 
-- 노션 포트폴리오: [노션 주소]
+- 노션 포트폴리오: [waiting-molybdenum-236.notion.site]
