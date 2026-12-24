@@ -1,0 +1,10 @@
+# 빌드할 때 생기는 파일
+Debug/
+Release/
+build/
+*.o
+*.elf
+*.map
+*.lss
+*.eep
+*.d
